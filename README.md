@@ -1,4 +1,4 @@
-# ![WatchTogether](docs/neon/cover.svg)
+# ![WatchTogether](docs/neon/cover.svg?v=cinema1)
 
 [Room server](server.js) · [Player and chat](public/room.js) · [Room UI](public/room.html)
 
