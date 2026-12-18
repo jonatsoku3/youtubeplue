@@ -1,4 +1,4 @@
-# ![WatchTogether](docs/neon/cover.svg?v=action1)
+# ![WatchTogether](docs/neon/cover.svg?v=shift1)
 
 [Room server](server.js) · [Player and chat](public/room.js) · [Room UI](public/room.html)
 
